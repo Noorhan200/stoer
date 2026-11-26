@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\store . doman\store . doman.csproj" />
+    <ProjectReference Include="..\store . doman\store . Domain.csproj" />
   </ItemGroup>
 
 </Project>

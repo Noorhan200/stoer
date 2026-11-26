@@ -1,9 +1,7 @@
 ﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using Store.Domain.Entities;
-using System.Collections.Generic;
-using System.Reflection.Emit;
-
+using Microsoft.EntityFrameworkCore.Design;
 namespace Store.Infrastructure.Persistence;
 
 public class StoreDbContext(DbContextOptions<StoreDbContext> options)
@@ -30,8 +28,9 @@ public class StoreDbContext(DbContextOptions<StoreDbContext> options)
         foreach (var entry in ChangeTracker.Entries<BaseEntity>())
         {
             if (entry.State == EntityState.Added)
+            {
                 entry.Entity.CreatedAt = now;
-
+            }
             else if (entry.State == EntityState.Modified)
             {
                 entry.Entity.UpdatedAt = now;

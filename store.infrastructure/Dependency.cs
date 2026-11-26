@@ -15,7 +15,7 @@ public static class DependencyInjection
         services.AddDbContext<StoreDbContext>(options =>
             options.UseSqlServer(
                 configuration.GetConnectionString(
-                    "DefaultConnection")));
+                    "StoreDB")));
 
         return services;
     }

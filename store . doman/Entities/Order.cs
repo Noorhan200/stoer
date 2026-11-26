@@ -14,4 +14,5 @@ namespace Store.Domain.Entities
 
 
     }
+
 }

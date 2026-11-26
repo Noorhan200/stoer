@@ -1,6 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using store.Domain.Entities;
+using Store.Domain.Entities;
 using Store.Domain.Entities;
 
 namespace Store.Infrastructure.Persistence.Configurations;

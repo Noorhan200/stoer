@@ -1,4 +1,5 @@
-﻿namespace Store.Domain.Entities;
+﻿namespace
+    Store.Domain.Entities;
 
 public abstract class BaseEntity
 {

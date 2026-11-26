@@ -5,7 +5,7 @@ VisualStudioVersion = 17.14.37827.9
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "store . doman", "store . doman\store . doman.csproj", "{D7034139-DA3A-48AF-8539-B2936BE22641}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "store . Domain", "store . doman\store . Domain.csproj", "{D7034139-DA3A-48AF-8539-B2936BE22641}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "store.infrastructure", "store.infrastructure\store.infrastructure.csproj", "{FCACB49C-7A77-44A9-92DF-A2E9B75D93FE}"
 EndProject
